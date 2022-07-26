@@ -31,6 +31,6 @@ Reference: https://docs.docker.com/storage/volumes/#choose-the--v-or---mount-fla
 - with `-v` syntax: `docker run -it --rm -v $PWD:/usr/src/app ruby:3.1.2-alpine sh` 
 
 ## Listing images and containers
-`docker image ls` List images
-`docker ps` Shows only running containers
-`docker ps -a` Shows all containers
+- `docker image ls` List images
+- `docker ps` Shows only running containers
+- `docker ps -a` Shows all containers
