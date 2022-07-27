@@ -78,14 +78,23 @@ But this one we already know how to solve. (Reference: https://renehernandez.io/
 ```
 Can't find the 'libpq-fe.h header
 *****************************************************************************
-
 Unable to find PostgreSQL client library.
-
-Please install libpq or postgresql client package like so:
-  sudo apt install libpq-dev
-  sudo yum install postgresql-devel
-  sudo zypper in postgresql-devel
-  sudo pacman -S postgresql-libs
 ```
-
-TO BE CONTINUED...
+Draft:
+- Update dockerfile with COPY commands, copy Gemfile and Gemfile.lock
+- RUN bundle install
+- COPY the source code into the container
+- Add the CMD to run the puma server
+- Fix issue 
+```
+None of the paths included in TZInfo::DataSources::ZoneinfoDataSource.search_path are valid zoneinfo directories. (TZInfo::DataSources::ZoneinfoDirectoryNotFound)
+- Fix issue 
+```
+Error loading shared library ld-linux-aarch64.so.1
+```
+- Expose port 3000 when running container (check the run options with `docker run --help`)
+- Fix issue by creating our docker compose file
+```
+connection to server on socket "/run/postgresql/.s.PGSQL.5432" failed: No such file or directory
+Is the server running locally and accepting connections on that socket?
+```
