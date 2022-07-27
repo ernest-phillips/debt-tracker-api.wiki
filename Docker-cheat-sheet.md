@@ -88,7 +88,8 @@ Draft:
 - Fix issue 
 ```
 None of the paths included in TZInfo::DataSources::ZoneinfoDataSource.search_path are valid zoneinfo directories. (TZInfo::DataSources::ZoneinfoDirectoryNotFound)
-- Fix issue 
+```
+- Fix issue
 ```
 Error loading shared library ld-linux-aarch64.so.1
 ```
